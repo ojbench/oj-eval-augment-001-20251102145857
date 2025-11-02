@@ -1,0 +1,10 @@
+# Required by README
+CMakeFiles/
+CMakeCache.txt
+
+# Common CMake build outputs
+cmake_install.cmake
+Makefile
+code
+install_manifest.txt
+
